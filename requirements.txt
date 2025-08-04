@@ -1,0 +1,11 @@
+gensim==4.3.3
+numpy==2.3.2
+openai==1.98.0
+Pillow==11.3.0
+qwen_vl_utils==0.0.11
+scikit_learn==1.7.1
+torch==2.7.0
+torchvision==0.22.0
+tqdm==4.67.1
+transformers==4.51.3
+vllm==0.9.1
