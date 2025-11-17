@@ -1,6 +1,6 @@
 # MemoDetector
 
-This is the official code repo for our paper: Enhancing Meme Emotion Understanding with Multi-Level Modality Enhancement and Dual-Stage Modal Fusion.
+This is the official code repo for our paper: [Enhancing Meme Emotion Understanding with Multi-Level Modality Enhancement and Dual-Stage Modal Fusion](https://www.arxiv.org/abs/2511.11126).
 
 ## 0 Environment Setup
 
@@ -29,5 +29,6 @@ python train.py --pre_fuse --fuse bi_cross_attn --dataset metmeme --device 0
 If you want to run other ablations, please change cmd options.
 
 ## 3 Evaluation
+
 
 Final test results can be found in Logs folder, where the average metrics of 5 runnings are recorded.
